@@ -1,0 +1,11 @@
+{
+  "id": "ml-polynomial",
+  "name": "Multivariate Polynomial Regression",
+  "runtime": "module",
+  "entry": "./module.js",
+  "style": "./style.css",
+  "frame": {
+    "minHeight": 520,
+    "aspectRatio": "auto"
+  }
+}

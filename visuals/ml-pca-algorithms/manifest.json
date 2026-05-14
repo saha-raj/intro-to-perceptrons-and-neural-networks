@@ -1,0 +1,11 @@
+{
+  "id": "ml-pca-algorithms",
+  "name": "PCA Demo - Algorithm Deck",
+  "runtime": "module",
+  "entry": "./module.js",
+  "style": "./style.css",
+  "frame": {
+    "minHeight": 520,
+    "aspectRatio": "auto"
+  }
+}

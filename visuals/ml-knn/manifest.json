@@ -1,0 +1,11 @@
+{
+  "id": "ml-knn",
+  "name": "k-Nearest Neighbors Demo",
+  "runtime": "module",
+  "entry": "./module.js",
+  "style": "./style.css",
+  "frame": {
+    "minHeight": 520,
+    "aspectRatio": "auto"
+  }
+}

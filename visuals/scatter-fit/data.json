@@ -1,0 +1,9 @@
+{
+  "baselineIntercept": 10,
+  "baselineSlope": 0.68,
+  "gridLines": 5,
+  "noiseAmplitude": 14,
+  "pointCount": 24,
+  "xDomain": [0, 100],
+  "yPadding": 12
+}

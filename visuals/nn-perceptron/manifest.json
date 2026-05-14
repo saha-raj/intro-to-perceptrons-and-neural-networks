@@ -1,0 +1,11 @@
+{
+  "id": "nn-perceptron",
+  "name": "Perceptron Visuals",
+  "runtime": "module",
+  "entry": "./module.js",
+  "style": "./style.css",
+  "frame": {
+    "minHeight": 520,
+    "aspectRatio": "auto"
+  }
+}

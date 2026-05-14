@@ -1,0 +1,11 @@
+{
+  "id": "ml-regression-algorithms",
+  "name": "Regression Fit Demo - Algorithm Deck",
+  "runtime": "module",
+  "entry": "./module.js",
+  "style": "./style.css",
+  "frame": {
+    "minHeight": 520,
+    "aspectRatio": "auto"
+  }
+}

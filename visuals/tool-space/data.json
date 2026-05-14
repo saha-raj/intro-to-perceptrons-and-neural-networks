@@ -1,0 +1,103 @@
+{
+  "points": [
+    {
+      "id": "chatgpt",
+      "label": "ChatGPT",
+      "description": "General-purpose chat interface that is open-ended, reusable, and primarily information-seeking.",
+      "x": 0.83,
+      "y": 0.77,
+      "category": "upper-right",
+      "showLabel": true
+    },
+    {
+      "id": "claude",
+      "label": "Claude",
+      "description": "General assistant optimized for broad reasoning and synthesis across many tasks.",
+      "x": 0.76,
+      "y": 0.87,
+      "category": "upper-right",
+      "showLabel": true
+    },
+    {
+      "id": "gemini",
+      "label": "Gemini",
+      "description": "General multimodal assistant that also sits in the reusable, stochastic-information quadrant.",
+      "x": 0.9,
+      "y": 0.71,
+      "category": "upper-right",
+      "showLabel": true
+    },
+    {
+      "id": "agent-workflow",
+      "label": "Agent Workflow",
+      "description": "Structured automation scaffold that can be reused repeatedly across a class of tasks.",
+      "x": 0.28,
+      "y": 0.82,
+      "category": "upper-left"
+    },
+    {
+      "id": "slide-engine",
+      "label": "Slide Engine",
+      "description": "Deterministic presentation framework with reusable structure and layout rules.",
+      "x": 0.36,
+      "y": 0.73,
+      "category": "upper-left"
+    },
+    {
+      "id": "build-pipeline",
+      "label": "Build Pipeline",
+      "description": "A repeatable system that turns specifications into a consistent output artifact.",
+      "x": 0.17,
+      "y": 0.66,
+      "category": "upper-left"
+    },
+    {
+      "id": "one-off-script",
+      "label": "One-off Script",
+      "description": "A targeted deterministic tool for a single recurring micro-task.",
+      "x": 0.18,
+      "y": 0.2,
+      "category": "lower-left"
+    },
+    {
+      "id": "prompt-template",
+      "label": "Prompt Template",
+      "description": "A narrowly-scoped framework that helps produce one type of output reliably.",
+      "x": 0.33,
+      "y": 0.34,
+      "category": "lower-left"
+    },
+    {
+      "id": "sql-helper",
+      "label": "SQL Helper",
+      "description": "A constrained deterministic helper where the interface and output type are tightly bounded.",
+      "x": 0.41,
+      "y": 0.17,
+      "category": "lower-left"
+    },
+    {
+      "id": "idea-draft",
+      "label": "Idea Draft",
+      "description": "An open-ended, stochastic interaction used to generate one specific artifact or idea.",
+      "x": 0.67,
+      "y": 0.3,
+      "category": "lower-right"
+    },
+    {
+      "id": "research-chat",
+      "label": "Research Chat",
+      "description": "A single-session exploratory conversation used to gather and synthesize information.",
+      "x": 0.81,
+      "y": 0.2,
+      "category": "lower-right"
+    },
+    {
+      "id": "copy-pass",
+      "label": "Copy Pass",
+      "description": "A one-shot generative pass for a specific draft, post, or explanation.",
+      "x": 0.58,
+      "y": 0.4,
+      "category": "lower-right"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "ml-regression",
+  "name": "Regression Fit Demo",
+  "runtime": "module",
+  "entry": "./module.js",
+  "style": "./style.css",
+  "frame": {
+    "minHeight": 520,
+    "aspectRatio": "auto"
+  }
+}

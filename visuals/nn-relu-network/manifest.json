@@ -1,0 +1,11 @@
+{
+  "id": "nn-relu-network",
+  "name": "ReLU Neural Network Visuals",
+  "runtime": "module",
+  "entry": "./module.js",
+  "style": "./style.css",
+  "frame": {
+    "minHeight": 520,
+    "aspectRatio": "auto"
+  }
+}

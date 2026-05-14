@@ -1,0 +1,14 @@
+{
+  "id": "tool-space",
+  "name": "Tool Space",
+  "runtime": "module",
+  "entry": "./module.js",
+  "style": "./style.css",
+  "assets": {
+    "data": "./data.json"
+  },
+  "frame": {
+    "minHeight": 520,
+    "aspectRatio": "1 / 1"
+  }
+}

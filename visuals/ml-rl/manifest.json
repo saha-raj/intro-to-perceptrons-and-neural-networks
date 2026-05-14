@@ -1,0 +1,11 @@
+{
+  "id": "ml-rl",
+  "name": "Reinforcement Learning Gridworld Demo",
+  "runtime": "module",
+  "entry": "./module.js",
+  "style": "./style.css",
+  "frame": {
+    "minHeight": 520,
+    "aspectRatio": "auto"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "id": "ml-decision-tree",
+  "name": "Decision Tree Classification Demo",
+  "runtime": "module",
+  "entry": "./module.js",
+  "style": "./style.css",
+  "frame": {
+    "minHeight": 520,
+    "aspectRatio": "auto"
+  }
+}

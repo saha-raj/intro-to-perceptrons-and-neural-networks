@@ -1,0 +1,14 @@
+{
+  "id": "scatter-fit",
+  "name": "Scatter With Best-Fit Line",
+  "runtime": "module",
+  "entry": "./module.js",
+  "style": "./style.css",
+  "assets": {
+    "config": "./data.json"
+  },
+  "frame": {
+    "minHeight": 460,
+    "aspectRatio": "1 / 1"
+  }
+}

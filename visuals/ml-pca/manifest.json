@@ -1,0 +1,11 @@
+{
+  "id": "ml-pca",
+  "name": "PCA Demo",
+  "runtime": "module",
+  "entry": "./module.js",
+  "style": "./style.css",
+  "frame": {
+    "minHeight": 520,
+    "aspectRatio": "auto"
+  }
+}

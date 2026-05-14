@@ -1,0 +1,11 @@
+{
+  "id": "ml-polynomial-algorithms",
+  "name": "Multivariate Polynomial Regression - Algorithm Deck",
+  "runtime": "module",
+  "entry": "./module.js",
+  "style": "./style.css",
+  "frame": {
+    "minHeight": 520,
+    "aspectRatio": "auto"
+  }
+}

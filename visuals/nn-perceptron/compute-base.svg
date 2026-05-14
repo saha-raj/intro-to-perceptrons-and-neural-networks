@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 560">
+  <style>
+    text { font-family: 'JetBrains Mono', monospace; }
+  </style>
+  <defs>
+    <g id="compute-arrowhead-template">
+      <path d="M -9 -9 L 0 0 L -9 9" fill="none" stroke="#8a8d91" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+  </defs>
+
+  <g class="nn-perceptron__compute" data-role="compute-base">
+    <text x="42" y="48" class="nn-perceptron__title">weighted sum → threshold</text>
+
+    <line id="compute-w1-line" x1="95" y1="160" x2="312.4" y2="229.7" stroke="#8a8d91" stroke-width="2.6" />
+    <use href="#compute-arrowhead-template" x="227.5" y="202.5" transform="rotate(17.8 227.5 202.5)" />
+    <line id="compute-w2-line" x1="95" y1="330" x2="312.4" y2="260.3" stroke="#8a8d91" stroke-width="2.6" />
+    <use href="#compute-arrowhead-template" x="227.5" y="287.5" transform="rotate(-17.8 227.5 287.5)" />
+    <line id="compute-b-line" x1="360" y1="245" x2="495" y2="245" stroke="#8a8d91" stroke-width="2.6" />
+    <use href="#compute-arrowhead-template" x="452.5" y="245" />
+    <line x1="545" y1="245" x2="648" y2="245" stroke="#8a8d91" stroke-width="2.6" />
+    <use href="#compute-arrowhead-template" x="621.5" y="245" />
+
+    <text id="compute-w1-label" x="158" y="176" class="nn-perceptron__node-detail" font-size="19">× w₁</text>
+    <text id="compute-w2-label" x="158" y="348" class="nn-perceptron__node-detail" font-size="19">× w₂</text>
+    <text x="436" y="235" class="nn-perceptron__node-detail" font-size="19">+ b</text>
+
+    <g id="compute-node-x1">
+      <circle cx="95" cy="160" r="50" fill="#fcf9f4" stroke="#1f2933" stroke-width="3" />
+      <text x="95" y="168" text-anchor="middle" class="nn-perceptron__node-label">x₁</text>
+      <text id="compute-x1-detail" x="95" y="234" text-anchor="middle" class="nn-perceptron__node-detail" font-size="19">x₁ = 1.00</text>
+    </g>
+
+    <g id="compute-node-x2">
+      <circle cx="95" cy="330" r="50" fill="#fcf9f4" stroke="#1f2933" stroke-width="3" />
+      <text x="95" y="338" text-anchor="middle" class="nn-perceptron__node-label">x₂</text>
+      <text id="compute-x2-detail" x="95" y="404" text-anchor="middle" class="nn-perceptron__node-detail" font-size="19">x₂ = 1.00</text>
+    </g>
+
+    <g id="compute-node-sum">
+      <circle cx="360" cy="245" r="50" fill="#fcf9f4" stroke="#1f2933" stroke-width="3" />
+      <text x="360" y="253" text-anchor="middle" class="nn-perceptron__node-label">Σ</text>
+      <text id="compute-z-detail" x="360" y="319" text-anchor="middle" class="nn-perceptron__node-detail" font-size="19"></text>
+    </g>
+
+    <g id="compute-node-activation">
+      <circle cx="545" cy="245" r="50" fill="#fcf9f4" stroke="#1f2933" stroke-width="3" />
+      <text x="545" y="253" text-anchor="middle" class="nn-perceptron__node-label">z ≥ 0</text>
+      <text x="545" y="319" text-anchor="middle" class="nn-perceptron__node-detail" font-size="19">activation</text>
+    </g>
+
+    <g id="compute-node-yhat">
+      <circle id="compute-yhat-circle" cx="690" cy="245" r="42" class="nn-perceptron__node--one" stroke="#1f2933" stroke-width="3" />
+      <text x="690" y="253" text-anchor="middle" class="nn-perceptron__node-label">ŷ</text>
+      <text id="compute-yhat-detail" x="690" y="319" text-anchor="middle" class="nn-perceptron__node-detail" font-size="19">ŷ = 1</text>
+    </g>
+
+    <g id="compute-z-meter">
+      <text x="210" y="450" class="nn-perceptron__node-detail" font-size="19">weighted sum z</text>
+      <line x1="210" y1="470" x2="550" y2="470" stroke="rgba(23, 30, 38, 0.18)" stroke-width="14" stroke-linecap="round" />
+      <line id="compute-z-meter-value" x1="380" y1="470" x2="431" y2="470" class="nn-perceptron__meter-one" stroke-width="14" stroke-linecap="round" />
+      <text x="375" y="498" class="nn-perceptron__node-detail" font-size="18">0</text>
+    </g>
+  </g>
+</svg>
